@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: nzassa-immo
+    runtime: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "node server.js"
+    healthCheckPath: "/api/state"
+    envVars:
+      - key: PORT
+        value: "10000"
