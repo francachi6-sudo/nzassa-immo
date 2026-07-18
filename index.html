@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N'ZASSA CONNECT — Mise en relation assistée par IA</title>
+  <meta name="description" content="Plateforme de mise en relation entre particuliers et entreprises prestataires de services, assistée par IA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="brand" data-view="home">
+        <span class="brand__logo">N</span>
+        <span class="brand__name">'ZASSA <strong>CONNECT</strong></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#" data-view="home" class="nav__link">Accueil</a>
+        <a href="#" data-view="services" class="nav__link">Services</a>
+        <a href="#" data-view="immobilier" class="nav__link">Immobilier</a>
+        <a href="#" data-view="ai" class="nav__link">Assistant IA</a>
+        <a href="#" data-view="about" class="nav__link">À propos</a>
+      </nav>
+      <div class="header__actions" id="headerActions"></div>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main id="app"><!-- views injected here --></main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="brand brand--light">
+          <span class="brand__logo">N</span>
+          <span class="brand__name">'ZASSA <strong>CONNECT</strong></span>
+        </div>
+        <p class="footer__tag">La mise en relation intelligente entre particuliers et entreprises.</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h4>Plateforme</h4>
+          <a href="#" data-view="services">Explorer les services</a>
+          <a href="#" data-view="ai">Assistant IA</a>
+          <a href="#" data-view="about">À propos</a>
+        </div>
+        <div>
+          <h4>Compte</h4>
+          <a href="#" data-view="auth">Connexion</a>
+          <a href="#" data-view="publish">Publier une annonce</a>
+          <a href="#" data-view="dashboard">Tableau de bord</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <span>© 2026 N'ZASSA CONNECT — Tous droits réservés.</span>
+      <span>Fait avec ⚡ et de l'IA</span>
+    </div>
+  </footer>
+
+  <!-- ===== Modals ===== -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__card" id="modalCard"></div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="js/store.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
